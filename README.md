@@ -85,11 +85,9 @@ mindset:    Learn deeply. Build thoughtfully. Iterate constantly.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Moizzshahid&show_icons=true&hide_border=true&rank_icon=github&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=3fb950" alt="GitHub statistics"/>
+<img width="100%" src="./assets/profile-stats.svg" alt="Repository metrics generated from GitHub public data"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Moizzshahid&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Most used languages"/>
-
-<img width="80%" src="https://streak-stats.demolab.com?user=Moizzshahid&hide_border=true&background=0D1117&ring=3FB950&fire=3FB950&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" alt="Contribution streak"/>
+<img width="100%" src="./assets/languages.svg" alt="Language distribution across public repositories"/>
 
 </div>
 
@@ -97,15 +95,17 @@ mindset:    Learn deeply. Build thoughtfully. Iterate constantly.
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Moizzshahid&bg_color=0d1117&color=c9d1d9&line=3fb950&point=58a6ff&area=true&hide_border=true" alt="Contribution activity graph"/>
+<img width="100%" src="./assets/activity.svg" alt="Recent public GitHub event activity"/>
 
 </div>
 
-## 06 / ACHIEVEMENTS
+<sub>Activity trace uses GitHub's recent public events feed; it is not a complete contribution-calendar or private-activity count.</sub>
+
+## 06 / GITHUB ACHIEVEMENTS
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=Moizzshahid&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=4" alt="GitHub profile trophies"/>
+<a href="https://github.com/Moizzshahid?tab=achievements">[ VIEW OFFICIAL GITHUB ACHIEVEMENTS ]</a>
 
 </div>
 
